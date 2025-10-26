@@ -1,0 +1,109 @@
+<html>
+    <head>
+        <title>Tunisino Romano</title>
+        <link rel="icon" href="../src/Logo.png" type="image/png">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <style>
+            body {
+                color: white;
+                font-family: "Roboto", sans-serif;
+            }
+        </style>
+    </head>
+    <body style="background-color: #1a1a1a;"> 
+        <div style="display: grid; grid-template-areas: 'a a b' 'c d d'; grid-template-rows: 150px 300px; grid-template-columns: 1fr 2fr 1fr; gap: 10px;">
+            <div style="grid-area: a; background-color: #575757; padding: 20px; border-radius: 10px;">
+                <h1>Temperature</h1>
+                <p>Current: 22°C</p>
+            </div>
+            <div style="grid-area: b; background-color: #575757; padding: 20px; border-radius: 10px;">
+                <h1>Humidity</h1>
+                <p>Current: 55%</p>
+            </div>
+            <div style="grid-area: c; background-color: #575757; padding: 20px; border-radius: 10px;">
+                <h1>Light</h1>
+                <p>Current: 300 lux</p>
+                <div style="margin-top: 20px;">
+                    <label style="display: flex; align-items: center; cursor: pointer;">
+                        <span style="margin-right: 10px;">Light Control</span>
+                        <input type="checkbox" style="display: none;" id="lightSwitch">
+                        <span style="width: 50px; height: 25px; background-color: #ccc; border-radius: 25px; position: relative; display: inline-block;">
+                            <span style="width: 21px; height: 21px; background-color: white; border-radius: 50%; position: absolute; top: 2px; left: 2px; transition: 0.3s;" id="switchKnob"></span>
+                        </span>
+                    </label>
+                </div>
+                <script>
+                    const lightSwitch = document.getElementById('lightSwitch');
+                    const switchKnob = document.getElementById('switchKnob');
+
+                    lightSwitch.addEventListener('change', () => {
+                        if (lightSwitch.checked) {
+                            switchKnob.style.left = '27px';
+                            switchKnob.style.backgroundColor = '#4caf50';
+                        } else {
+                            switchKnob.style.left = '2px';
+                            switchKnob.style.backgroundColor = 'white';
+                        }
+                    });
+                </script>
+            </div>
+            <div style="grid-area: d; background-color: #575757; padding: 20px; border-radius: 10px;">
+                <h1>Watering Schedule </h1>
+                <table></table>
+            <table style="width: 100%; border-collapse: collapse; color: white; border-color: white;">
+                <thead>
+                    <tr>
+                        <th style="border: 1px solid white; padding: 5px;">Sun</th>
+                        <th style="border: 1px solid white; padding: 5px;">Mon</th>
+                        <th style="border: 1px solid white; padding: 5px;">Tue</th>
+                        <th style="border: 1px solid white; padding: 5px;">Wed</th>
+                        <th style="border: 1px solid white; padding: 5px;">Thu</th>
+                        <th style="border: 1px solid white; padding: 5px;">Fri</th>
+                        <th style="border: 1px solid white; padding: 5px;">Sat</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td style="border: 1px solid white; padding: 5px;">1</td>
+                        <td style="border: 1px solid white; padding: 5px;">2</td>
+                        <td style="border: 1px solid white; padding: 5px;">3</td>
+                        <td style="border: 1px solid white; padding: 5px;">4</td>
+                        <td style="border: 1px solid white; padding: 5px;">5</td>
+                        <td style="border: 1px solid white; padding: 5px;">6</td>
+                        <td style="border: 1px solid white; padding: 5px;">7</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid white; padding: 5px;">8</td>
+                        <td style="border: 1px solid white; padding: 5px;">9</td>
+                        <td style="border: 1px solid white; padding: 5px;">10</td>
+                        <td style="border: 1px solid white; padding: 5px;">11</td>
+                        <td style="border: 1px solid white; padding: 5px;">12</td>
+                        <td style="border: 1px solid white; padding: 5px;">13</td>
+                        <td style="border: 1px solid white; padding: 5px;">14</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid white; padding: 5px;">15</td>
+                        <td style="border: 1px solid white; padding: 5px;">16</td>
+                        <td style="border: 1px solid white; padding: 5px;">17</td>
+                        <td style="border: 1px solid white; padding: 5px;">18</td>
+                        <td style="border: 1px solid white; padding: 5px;">19</td>
+                        <td style="border: 1px solid white; padding: 5px;">20</td>
+                        <td style="border: 1px solid white; padding: 5px;">21</td>
+                    </tr>
+                    <tr>
+                        <td style="border: 1px solid white; padding: 5px;">22</td>
+                        <td style="border: 1px solid white; padding: 5px;">23</td>
+                        <td style="border: 1px solid white; padding: 5px;">24</td>
+                        <td style="border: 1px solid white; padding: 5px;">25</td>
+                        <td style="border: 1px solid white; padding: 5px;">26</td>
+                        <td style="border: 1px solid white; padding: 5px;">27</td>
+                        <td style="border: 1px solid white; padding: 5px;">28</td>
+                    </tr>
+                </tbody>
+            </table>
+            </div>
+        </div>
+    </body>
+</html>
